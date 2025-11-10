@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RESTAURANT</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.css">
+    
+    <script src="bootstrap/js/bootstrap.bundle.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link rel="stylesheet" href="css/style.css">
+  </head>
+<body>
+    <!-- barre de navigation -->
+     <nav class="navbar navbar-expand-lg bg-body-danger">
+  <div class="container-fluid">
+    <a class="navbar-brand text-white" href="#">Les Delices d'Anca</a>
+    <button class="navbar-toggler bg-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link-a" href="#">Accueil</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link-a" href="#menu">Menu</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link-a" href="#about">A propos de nous</a>
+        </li>
+      </ul>
+      <a href="#contact"class="btn btn-outline-warning">Contactez-nous</a>
+    </div>
+  </div>
+  
+</nav>
+
+<!-- section hero -->
+    <section class="hero d-flex justify-content-center align-items-center text-center text-white"> 
+        <div>
+    <p class="h1 fw-bold">L'art de bien manger</p>
+    <p class="h3">Savourez nos plats raffinés dans une ambiance conviviale.</p>
+    <a href="#menu" class="btn btn-light">Découvrir le menu</a>
+    </div>
+    </section>
+
+    <!-- section menu py signifie padding haut et bas-->
+ <section id="menu" class="container my-5 menu justify-content-center align-items-center text-center">
+    <p class="h1">Menu</p>
+    <div class="container"></div>
+    <div class="row d-flex align-items-stretch">
+
+        <!-- colonne 1 -->
+         <div class="col-lg-4 mb-3">
+            <div class="card h-100">
+         <img src="images/magaret.jpg" class="card-img-top" alt="">
+         <div class="card-body"></div>        
+  <h3 class="text-center fw-bold">
+      Magret de canard et son jus réduit</h3>
+      <p class="h6">Magret de canard et son jus réduit, courge butternut rôtie au miel, chutney de kumquat et riz soufflé…</p>
+     <p class="h6">18.000 FCFA</p>
+         </div>
+         </div>
+         <!-- fin colonne 1 -->
+
+         <!-- colonne 2 -->
+         <div class="col-lg-4 mb-3">
+            <div class="card h-100">
+                <!-- apres card-img-top ajouter objectif-fit-cover- style="height: 25vh;" -->
+         <img src="images/poulet.jpg" class="card-img-top" alt="">   
+         <div class="card-body"></div>
+             <h3 class="text-center fw-bold"> 
+         Poulet Braisé à la Sauce Terre de Côte d'Ivoire</h3>
+      <p class="h6">Poulet fermier tendre et juteux, lentement braisé et nappé d'une sauce épicée.</p>
+       <p class="h6">25.000 FCFA</p>  
+            </div>
+            </div>
+            <!-- fin colonne 2 -->
+
+            <!-- colonne 3 -->
+            <div class="col-lg-4 mb-3">
+                <div class="card h-100">
+                <img src="images/saumon.jpg" class="card-img-top" alt="">
+            <br><br><h3 class="text-center fw-bold">       
+      Saumon grillé à la perfection servi avec une sauce</h3>    
+       <p class="h6">Filet de saumon assaisonné et grillé à la perfection, servi avec une sauce au beurre citronné.</p>
+     <p class="h6">35.000 FCFA</p>
+     </div>       
+    </div>   
+    <!-- fin colonne 3 -->     
+
+    </div>
+ </section>
+
+ <!-- section A propos -->
+ <section id="about">
+    <div class="container my-5">
+        <p class="h1 fw-bold text-center mb-5">Qui sommes nous ?</p>
+    <div class="row d-flex f-start align-items-center">
+        <div class="col-md-6 position-relative">
+    <h3 class="fw-bold display-6 d-lg-flex flex-row mb-4">
+        <span class="position-absolue">Nous gérons </span><span class="ms-2"> vos évènements</span></h3>
+    <p class="h6 position">Laissez notre chef vous concocter un dîner privé ou un cocktail parfait chez vous ; ou laissez-nous simplement ajouter une touche de saveur à votre prochaine réunion de bureau, sortie en bateau ou pique-nique sur la plage.En partenariat avec notre restaurant partenaire, Rosewater Wine & Spirits, nous vous proposons une gamme complète de services de bar et de boissons.Contactez-nous par e-mail pour en savoir plus.</p>
+</div>
+<div class="col-md-6 text-center">
+    <img src="images/resto.jpg" class="img-fluid rounded" alt="">
+</div>
+</div>
+</div>
+ </section>
+
+ <!-- section contact -->
+  <section id="contact" class="container my-5">
+    <form class="form text-light p-4">
+    <h1 class="fw-bold text-center">Contactez-nous</h1>
+        <div class="mb-3 fw-bold ">
+            <label for="exampleFormControlInput1" class="form-label">Nom</label>
+  <input type="nom" class="form-control" id="exampleFormControlInput1" placeholder="Entrez votre nom">
+ </div>
+  <div class="mb-3 fw-bold">
+  <label for="exampleFormControlInput2" class="form-label">Email</label>
+  <input type="email" class="form-control" id="exampleFormControlInput2" placeholder="xxx@example.com">
+</div>
+<div class="mb-3 fw-bold">
+  <label for="exampleFormControlTextarea1" class="form-label">Votre Message</label>
+  <textarea class="form-control" id="exampleFormControlTextarea1" placeholder="Redigez votre message ici " rows="3"></textarea>
+</div>
+<div class="align-items-center text-center" >
+   <button type="submit" class="btn btn-primary">Valider</button>
+   </div>
+    </form>
+  </section>
+
+
+ <!-- pied de page -->
+
+<footer class="pied bg-dark py-4">
+  <div class="container text-center">
+    <p class="mb-3">Suivez-nous sur les réseaux sociaux</p>
+    <div class="d-flex justify-content-center gap-4 mb-3">
+      <a href="#" class="text-light fs-4"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="text-light fs-4"><i class="bi bi-instagram"></i></a>
+      <a href="#" class="text-light fs-4"><i class="bi bi-twitter"></i></a>
+      <a href="#" class="text-light fs-4"><i class="bi bi-linkedin"></i></a>
+    </div>
+    <p class="small mb-0">&copy; 2025 Les Delices d'AnCa | Tous droits réservés</p>
+  </div>
+</footer>
+</body>
+</html>
+
+
+
+
+   <!-- <footer class="pied">
+    <p>
+    &copy; 2025 Les Delices d'Anca| Tous droits réservés
+    </p>
+    <p class="align-items-stretch">
+        Facebook|
+        Instagram|
+    </p>
+   </footer> -->
+
+ <!-- <div class="container"></div>
+        <div class="row"></div>
+        <!-- colonne image -->
+<!-- <div class="col-md-12">
+    <div class="hero">
+    <img src="images/hero.jpg" class="img-fluid" alt="">
+    </div>*/ -->
